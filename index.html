@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO APP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="todo-header">
+        <h2>ToDo List</h2>
+        <img src="notebook .gif" alt="notebook gif " />
+      </div>
+
+      <div class="todo_inputs">
+        <input
+          type="text"
+          class="user_input"
+          id="user_input"
+          placeholder="Add your task "
+        />
+        
+        <img src="plus.png" alt="add button" id="btn" />
+      </div>
+
+      <ul id="list_todos" class="list_todos"></ul>
+      <p
+        style="color: rgb(177, 42, 42); font-size: 15px; font-weight: bold ; font-family: Trebuchet MS, sans-serif;"
+        id="errorMessage"
+      ></p>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
